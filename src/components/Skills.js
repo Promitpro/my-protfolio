@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const skills = [
   "HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Node.js",
-  "Express.js", "MongoDB", "MySQL", "Git & GitHub", "Tailwind CSS"
+  "Express.js", "MongoDB", "Git & GitHub", "Tailwind CSS"
 ];
 
 const Skills = () => {

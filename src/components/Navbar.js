@@ -5,7 +5,7 @@ const Navbar = () => {
   return (
     <nav className="fixed w-full bg-white/70 backdrop-blur-md z-50 shadow-md">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-        <div className="font-bold text-xl">Promit Purkayastha</div>
+        <div className="font-bold text-xl">Portfolio</div>
         <ul className="flex space-x-6 text-gray-700 font-medium">
           {["home", "about", "skills", "projects", "education", "contact"].map((item) => (
             <li key={item} className="cursor-pointer hover:text-blue-500">

@@ -13,7 +13,7 @@ const About = () => {
         About Me
       </motion.h2>
       <p className="text-lg text-gray-700 text-center">
-        I am a Computer Science and Engineering graduate from Sylhet Engineering College (affiliated with Shahjalal University of Science and Technology). Passionate about web development and problem-solving, I specialize in building responsive websites and full-stack applications using modern technologies.
+        I am a Computer Science and Engineering graduate from Sylhet Engineering College (affiliated with Shahjalal University of Science and Technology). Passionate about web development and problem-solving, I specialize in building responsive websites and frontend applications using modern technologies.
       </p>
     </section>
   );

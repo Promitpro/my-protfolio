@@ -4,11 +4,15 @@ import { motion } from "framer-motion";
 const projects = [
   {
     name: "Portfolio Website",
-    link: "https://your-portfolio-demo.com"
+    link: "https://portfolio-elf-e738c6.netlify.app/"
   },
   {
-    name: "E-commerce App",
-    link: "https://github.com/Promitpro/ecommerce-app"
+    name: "Movie downloading App",
+    link: "https://movie-downloading-project.netlify.app/"
+  },
+  {
+    name: "E-Commerce App",
+    link: "https://ema-jhon-simple-31b85.web.app/"
   }
 ];
 
